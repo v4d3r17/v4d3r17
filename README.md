@@ -29,7 +29,7 @@ I'm a Computer Science student focused on building real-world applications while
           
           Docker (exploring)
           
-          Databases (Exploring):
+      Databases (Exploring):
           
           PostgreSQL
           
